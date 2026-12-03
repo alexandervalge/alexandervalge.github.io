@@ -297,3 +297,4 @@ a.c:hover{border-color:#fff}
   .news.three li:not(.noimg){grid-template-columns:64px 1fr}
   .news.three img{width:64px;height:84px}
 }
+.config-lines{display:block;width:100%;margin-top:6px;font:14px/1.5 Consolas,"Courier New",monospace;padding:10px;border:1px solid var(--line);border-radius:2px;background:#fff;color:inherit;resize:vertical;word-break:break-all}
