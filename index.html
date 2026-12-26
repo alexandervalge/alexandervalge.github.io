@@ -492,5 +492,6 @@ if (PROV) { addEventListener("scroll", () => scener.forEach((S) => S.syns && S.r
   b.addEventListener("click", () => { root.dataset.lage = ljust() ? "morkt" : "ljust"; try { localStorage.setItem("lage", root.dataset.lage); } catch {} visa(); scener.forEach((S) => { if (S.s) { lampa(S.s); S.rita(); } }); }); visa(); }
 for (const b of $$(".kopiera")) if (navigator.clipboard) { b.hidden = false; const st = $("#status"); b.addEventListener("click", () => navigator.clipboard.writeText("alexander@alexandervalge.se").then(() => { b.textContent = "Kopierad"; st.textContent = "Mejladressen är kopierad."; setTimeout(() => { b.textContent = "Kopiera"; st.textContent = ""; }, 2500); }, () => { b.textContent = "Gick inte"; setTimeout(() => { b.textContent = "Kopiera"; }, 2500); })); }
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a2a8db61f24f49c6b2f4f5e5c5cef44b"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
