@@ -130,6 +130,7 @@ a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1p
 
 .stage { background: linear-gradient(to bottom, var(--paper) 0, var(--paper) 32%, var(--oat) 32%); padding-bottom: clamp(28px, 4vw, 48px); }
 .caption { font-size: var(--t-small); color: var(--muted); margin-top: 16px; max-width: 60em; }
+.caption-top { margin: 0 0 12px; }
 
 /* Before/after. Sizes inside use --u so the mock scales with the box. */
 .compare {
@@ -375,22 +376,23 @@ a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1p
 
     <div class="stage">
       <figure class="wrap">
+        <p class="caption caption-top">Påhittat företag</p>
         <div class="compare" id="compare">
           <div class="screen screen-old" aria-hidden="true">
             <div class="chrome">
               <span class="dots"><i></i><i></i><i></i></span>
-              <span class="url">Inte säker &nbsp;|&nbsp; wikstromsel.se</span>
+              <span class="url">Inte säker &nbsp;|&nbsp; Exempelvik El</span>
             </div>
             <div class="old-page">
               <div class="old-box">
-                <div class="old-title">Wikströms El AB</div>
+                <div class="old-title">Exempelvik El AB</div>
                 <div class="old-nav"><u>Hem</u>|<u>Om oss</u>|<u>Tjänster</u>|<u>Referenser</u>|<u>Gästbok</u>|<u>Kontakt</u></div>
                 <div class="old-welcome">Välkommen till vår hemsida!!</div>
                 <div class="old-row">
                   <div class="old-img">[bild saknas]</div>
-                  <div>Vi utför alla typer av elarbeten i Solna med omnejd. Vi har lång erfarenhet och kan hjälpa er med det mesta. Kontakta oss gärna för offert. Mer information finns under Tjänster.</div>
+                  <div>Vi utför alla typer av elarbeten i Exempelvik med omnejd. Vi har lång erfarenhet och kan hjälpa er med det mesta. Kontakta oss gärna för offert. Mer information finns under Tjänster.</div>
                 </div>
-                <div class="old-foot">Senast uppdaterad: 2012-03-14 &nbsp; Besökare: <span class="old-counter">004817</span><br>Copyright &copy; 2012 Wikströms El AB</div>
+                <div class="old-foot">Senast uppdaterad: 2012-03-14 &nbsp; Besökare: <span class="old-counter">004817</span><br>Copyright &copy; 2012 Exempelvik El AB</div>
               </div>
             </div>
           </div>
@@ -398,11 +400,11 @@ a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1p
           <div class="screen screen-new" aria-hidden="true">
             <div class="chrome">
               <span class="dots"><i></i><i></i><i></i></span>
-              <span class="url"><svg viewBox="0 0 10 12" fill="none"><rect x="1" y="5" width="8" height="6.5" rx="1.2" fill="#2E8B57"/><path d="M3 5V3.5a2 2 0 0 1 4 0V5" stroke="#2E8B57" stroke-width="1.4"/></svg>wikstromsel.se</span>
+              <span class="url"><svg viewBox="0 0 10 12" fill="none"><rect x="1" y="5" width="8" height="6.5" rx="1.2" fill="#2E8B57"/><path d="M3 5V3.5a2 2 0 0 1 4 0V5" stroke="#2E8B57" stroke-width="1.4"/></svg>Exempelvik El</span>
             </div>
             <div class="n-nav">
-              <span class="n-logo"><b><svg viewBox="0 0 12 16" fill="#BFE5CF"><path d="M7 0 0 9h4.5L3.5 16 12 6H7.3L7 0Z"/></svg></b>Wikströms El</span>
-              <span class="n-links"><span>Tjänster</span><span>Om oss</span><span class="n-tel">08-123 45 67</span></span>
+              <span class="n-logo"><b><svg viewBox="0 0 12 16" fill="#BFE5CF"><path d="M7 0 0 9h4.5L3.5 16 12 6H7.3L7 0Z"/></svg></b>Exempelvik El</span>
+              <span class="n-links"><span>Tjänster</span><span>Om oss</span><span class="n-tel">031-390 06 42</span></span>
             </div>
             <div class="n-hero">
               <div class="n-panel">
@@ -413,9 +415,9 @@ a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1p
                 <span class="n-svc">Felsökning <em>895 kr/h</em></span>
               </div>
               <div class="n-text">
-                <div class="n-h">Elektriker i Solna. Svar samma dag.</div>
+                <div class="n-h">Elektriker i Exempelvik. Svar samma dag.</div>
                 <div class="n-p">Från ett nytt eluttag till hela renoveringen. ROT-avdrag direkt på fakturan.</div>
-                <div class="n-btns"><span class="n-call">Ring 08-123 45 67</span><span class="n-quote">Begär offert</span></div>
+                <div class="n-btns"><span class="n-call">Ring 031-390 06 42</span><span class="n-quote">Begär offert</span></div>
                 <div class="n-checks"><span>Auktoriserad elinstallatör</span><span>Fast pris i offerten</span></div>
               </div>
             </div>
@@ -427,7 +429,7 @@ a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1p
           <label for="compare-range" class="vh">Jämför gammal och ny hemsida</label>
           <input type="range" id="compare-range" min="0" max="100" value="42">
         </div>
-        <figcaption class="caption">Dra i reglaget för att jämföra en gammal hemsida med en ny. Wikströms El är ett påhittat företag.</figcaption>
+        <figcaption class="caption">Dra i reglaget för att jämföra en gammal hemsida med en ny. Exempelvik El är ett påhittat företag.</figcaption>
       </figure>
     </div>
   </section>
@@ -474,18 +476,18 @@ a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1p
       <div class="phones" id="phones" role="group" aria-label="Tre exempel på mobilsidor">
         <div class="phone-item">
           <div class="phone" aria-hidden="true"><div class="scr p-el">
-            <div class="ph-top"><b>Wikströms El</b><span class="ph-menu"></span></div>
+            <div class="ph-top"><b>Exempelvik El</b><span class="ph-menu"></span></div>
             <div class="ph-hero">
-              <div class="ph-h">Elektriker i Solna.</div>
+              <div class="ph-h">Elektriker i Exempelvik.</div>
               <p>Svar samma dag. ROT-avdrag direkt på fakturan.</p>
-              <span class="ph-btn">Ring 08-123 45 67</span>
+              <span class="ph-btn">Ring 031-390 06 42</span>
             </div>
             <div class="ph-body">
               <div class="ph-list"><span>Laddbox<b>från 9 900 kr</b></span><span>Elcentral<b>offert</b></span><span>Belysning<b>offert</b></span><span>Felsökning<b>895 kr/h</b></span></div>
               <span class="ph-btn ph-ghost">Begär offert</span>
             </div>
           </div></div>
-          <div class="phone-text"><h3>Wikströms El</h3><p>Påhittad elektriker. Ringknapp högst upp och priser på vanliga jobb.</p></div>
+          <div class="phone-text"><h3>Exempelvik El</h3><p>Påhittad elektriker. Ringknapp högst upp och priser på vanliga jobb.</p></div>
         </div>
 
         <div class="phone-item">
