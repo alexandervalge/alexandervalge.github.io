@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Snabba och tydliga hemsidor för hantverkare, salonger, kliniker, små hotell och kaféer. Fast pris, klart inom två veckor.">
+<meta name="description" content="Snabba och tydliga hemsidor för hantverkare, salonger, kliniker, små hotell och kaféer. Fast pris, klart på två till tre veckor.">
 <meta property="og:title" content="Alexander Valge – hemsidor för lokala företag">
-<meta property="og:description" content="Fast pris, klart inom två veckor. Gratis genomgång av er nuvarande sida.">
+<meta property="og:description" content="Fast pris, klart på två till tre veckor. Gratis genomgång av er nuvarande sida.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#FBFAF6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
@@ -214,6 +214,12 @@ a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1p
 .scr { height: 100%; border-radius: 29px; overflow: hidden; display: flex; flex-direction: column; font-family: var(--font); font-size: 4.6cqw; line-height: 1.38; }
 .phone-text h3 { font-size: var(--t-h3); font-weight: 650; letter-spacing: -0.015em; }
 .phone-text p { color: var(--muted); font-size: 0.9375rem; margin-top: 4px; }
+.case { display: grid; gap: 28px; margin-top: 40px; }
+.case img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 14px; }
+.case h3 { font-size: var(--t-h3); font-weight: 650; letter-spacing: -0.015em; }
+.case p { margin-top: 8px; max-width: 34em; }
+.case blockquote { margin: 24px 0 0; font-size: var(--t-lead); line-height: 1.45; max-width: 28em; }
+.case cite { display: block; margin-top: 8px; color: var(--muted); font-size: 0.9375rem; font-style: normal; }
 .examples-note { color: var(--muted); font-size: var(--t-small); margin-top: 28px; }
 .swipe-hint { color: var(--muted); font-size: var(--t-small); margin-top: 14px; }
 
@@ -304,6 +310,7 @@ a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1p
   .phones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-inline: 0; padding: 0; overflow: visible; margin-top: 56px; }
   .phone-item { max-width: 300px; }
   .swipe-hint { display: none; }
+  .case { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: center; margin-top: 56px; }
   .offer-line { grid-template-columns: minmax(0, 4fr) minmax(0, 6fr) minmax(8.5rem, 3fr); grid-template-areas: "what incl amount"; gap: 32px; padding-block: 32px; }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
   .way { grid-template-columns: 7rem minmax(0, 1fr) auto; }
@@ -360,7 +367,7 @@ a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1p
         </div>
         <dl class="facts">
           <div class="fact"><dt>Pris</dt><dd>Fast, från <span class="nowrap">6 900 kr</span></dd></div>
-          <div class="fact"><dt>Leverans</dt><dd>Klart inom två veckor</dd></div>
+          <div class="fact"><dt>Leverans</dt><dd>Två till tre veckor</dd></div>
           <div class="fact"><dt>Kontakt</dt><dd>Direkt med mig</dd></div>
         </dl>
       </div>
@@ -442,6 +449,25 @@ a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1p
     </div>
   </section>
 
+  <!-- KUNDCASE: avstängt. Slå på först när kunden har godkänt namn, bild och citat.
+       Fyll i texterna inom [ ], lägg bilden i kundcase/, ta bort raden "Riktiga kundcase hamnar här"
+       längre ned och ta bort de här kommentarstecknen.
+  <section class="sec" id="kundcase">
+    <div class="wrap">
+      <h2 class="h2">Från en riktig kund. <span>[Kort rad om uppdraget]</span></h2>
+      <div class="case">
+        <img src="kundcase/[bild].webp" width="1440" height="900" loading="lazy" alt="[Beskrivning av bilden]">
+        <div>
+          <h3>[Företagsnamn]</h3>
+          <p>[Två eller tre meningar om vad som var fel och vad som gjordes]</p>
+          <blockquote>[Ordagrant citat]<cite>[Namn, roll, företag]</cite></blockquote>
+          <p><a class="link" href="[adress]">Besök sidan</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+  -->
+
   <section class="sec band" id="exempel">
     <div class="wrap">
       <h2 class="h2">Tre exempel. <span>Påhittade företag, så att ni ser hur det kan se ut i mobilen.</span></h2>
@@ -500,7 +526,7 @@ a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1p
       <h2 class="h2">Fast pris. <span>Ni vet vad det kostar innan vi börjar.</span></h2>
       <div class="offer">
         <div class="offer-line">
-          <div class="offer-what"><h3>En sida</h3><p class="offer-time">Klar inom en vecka</p></div>
+          <div class="offer-what"><h3>En sida</h3><p class="offer-time">Klar på cirka två veckor</p></div>
           <ul class="offer-incl">
             <li>En tydlig startsida med tjänster, kontaktuppgifter och karta</li>
             <li>Fungerar i mobilen och är säker med HTTPS</li>
@@ -509,7 +535,7 @@ a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1p
           <p class="amount"><span>6 900 kr</span></p>
         </div>
         <div class="offer-line">
-          <div class="offer-what"><h3>Företagssida</h3><p class="offer-time">Klar inom två veckor</p></div>
+          <div class="offer-what"><h3>Företagssida</h3><p class="offer-time">Klar på två till tre veckor</p></div>
           <ul class="offer-incl">
             <li>Upp till sex sidor, till exempel tjänster, om oss och kontakt</li>
             <li>Offertformulär eller onlinebokning</li>
@@ -528,7 +554,7 @@ a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1p
           <p class="amount"><span>349 kr/mån</span></p>
         </div>
       </div>
-      <p class="offer-note">Alla priser är exklusive moms. Har ni redan en domän behåller ni den. Sidan och domänen är alltid era, även om ni slutar med driften.</p>
+      <p class="offer-note">Alla priser är exklusive moms. Leveranstiden räknas från att jag har fått ert underlag och era bilder. Har ni redan en domän behåller ni den. Sidan och domänen är alltid era, även om ni slutar med driften.</p>
     </div>
   </section>
 
